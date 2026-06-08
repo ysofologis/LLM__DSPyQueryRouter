@@ -1,0 +1,103 @@
+{"query": "What is the capital of Germany?", "intent": "factual", "confidence": 0.98, "is_ambiguous": false, "missing_context": "None"}
+{"query": "When did the French Revolution start?", "intent": "factual", "confidence": 0.98, "is_ambiguous": false, "missing_context": "None"}
+{"query": "How many elements are in the periodic table?", "intent": "factual", "confidence": 0.97, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Who invented the printing press?", "intent": "factual", "confidence": 0.98, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What is the largest desert in the world?", "intent": "factual", "confidence": 0.96, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What year did Neil Armstrong walk on the Moon?", "intent": "factual", "confidence": 0.99, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What is the density of gold?", "intent": "factual", "confidence": 0.94, "is_ambiguous": false, "missing_context": "None"}
+{"query": "How many bones are in the human body?", "intent": "factual", "confidence": 0.97, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What is the deepest ocean trench?", "intent": "factual", "confidence": 0.95, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Who wrote The Odyssey?", "intent": "factual", "confidence": 0.99, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What is the capital of Italy?", "intent": "factual", "confidence": 0.98, "is_ambiguous": false, "missing_context": "None"}
+{"query": "When did the Berlin Wall fall?", "intent": "factual", "confidence": 0.97, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What is the hardest natural substance?", "intent": "factual", "confidence": 0.95, "is_ambiguous": false, "missing_context": "None"}
+{"query": "How long does it take Earth to orbit the Sun?", "intent": "factual", "confidence": 0.99, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What is the most spoken language in the world?", "intent": "factual", "confidence": 0.96, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Should I learn Rust or Go in 2024?", "intent": "opinion", "confidence": 0.82, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Is it worth adopting microservices at our scale?", "intent": "opinion", "confidence": 0.79, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What is the best way to structure a monorepo?", "intent": "opinion", "confidence": 0.77, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Should we use NoSQL or SQL for our new project?", "intent": "opinion", "confidence": 0.80, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Is TDD overrated?", "intent": "opinion", "confidence": 0.81, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What is the best editor for Python development?", "intent": "opinion", "confidence": 0.78, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Is code coverage a useful metric?", "intent": "opinion", "confidence": 0.75, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Should startups use managed services or self-host?", "intent": "opinion", "confidence": 0.77, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What's your opinion on Zod for runtime validation?", "intent": "opinion", "confidence": 0.80, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Is serverless the future of backend?", "intent": "opinion", "confidence": 0.76, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What is the best approach to error handling?", "intent": "opinion", "confidence": 0.74, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Should we write documentation before or after coding?", "intent": "opinion", "confidence": 0.78, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Is a code freeze before release a good practice?", "intent": "opinion", "confidence": 0.76, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Write a Fibonacci generator in Python.", "intent": "code", "confidence": 0.96, "is_ambiguous": false, "missing_context": "None"}
+{"query": "How do I parse a CSV file in Rust?", "intent": "code", "confidence": 0.94, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Implement a doubly linked list in TypeScript.", "intent": "code", "confidence": 0.93, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Write a function to find duplicates in an array.", "intent": "code", "confidence": 0.95, "is_ambiguous": false, "missing_context": "None"}
+{"query": "How do I make an HTTP POST request in Go?", "intent": "code", "confidence": 0.94, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Create a Dockerfile for a Python FastAPI application.", "intent": "code", "confidence": 0.91, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Write a regex to validate a URL.", "intent": "code", "confidence": 0.93, "is_ambiguous": false, "missing_context": "None"}
+{"query": "How do I deep clone an object in JavaScript?", "intent": "code", "confidence": 0.95, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Implement a retry decorator in Python with exponential backoff.", "intent": "code", "confidence": 0.90, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Write a SQL query to get the top 5 highest-paid employees by department.", "intent": "code", "confidence": 0.92, "is_ambiguous": false, "missing_context": "None"}
+{"query": "How do I read environment variables in Node.js?", "intent": "code", "confidence": 0.96, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Implement a hash map from scratch in Python.", "intent": "code", "confidence": 0.89, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Write a Python script to send an email via SMTP.", "intent": "code", "confidence": 0.92, "is_ambiguous": false, "missing_context": "None"}
+{"query": "How do I implement authentication in FastAPI?", "intent": "code", "confidence": 0.91, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Write a merge sort implementation in Java.", "intent": "code", "confidence": 0.94, "is_ambiguous": false, "missing_context": "None"}
+{"query": "How do I handle CORS in Express.js?", "intent": "code", "confidence": 0.93, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Write a short fable about a failing test suite.", "intent": "creative", "confidence": 0.89, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Create a sci-fi opening crawl about a rogue AI.", "intent": "creative", "confidence": 0.86, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Write a parody of a TED talk titled 'Why I Documented Everything'.", "intent": "creative", "confidence": 0.87, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Compose a haiku about a zero-day exploit.", "intent": "creative", "confidence": 0.91, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Write a fake Yelp review for a chaotic standup meeting.", "intent": "creative", "confidence": 0.88, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Create a product pitch for 'Blockchain-Powered Toast'.", "intent": "creative", "confidence": 0.84, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Write an obituary for a deprecated JavaScript framework.", "intent": "creative", "confidence": 0.88, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Compose a limerick about a merge conflict.", "intent": "creative", "confidence": 0.90, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Write a breakup letter from a developer to their legacy codebase.", "intent": "creative", "confidence": 0.86, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Create a fake academic paper title about over-engineering.", "intent": "creative", "confidence": 0.87, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Write a mission statement for 'Copilot-Slayer Inc.'", "intent": "creative", "confidence": 0.85, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Compose a graduation speech for bootcamp graduates.", "intent": "creative", "confidence": 0.88, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Write a wedding vow for a couple united by a shared git repo.", "intent": "creative", "confidence": 0.85, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Create a fortune telling prediction for the next JavaScript framework.", "intent": "creative", "confidence": 0.86, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Tell me about the error.", "intent": "ambiguous", "confidence": 0.78, "is_ambiguous": true, "missing_context": "The specific error message, code, or system being referenced."}
+{"query": "What should I do next?", "intent": "ambiguous", "confidence": 0.76, "is_ambiguous": true, "missing_context": "The specific task, project, or decision context."}
+{"query": "What's the issue?", "intent": "ambiguous", "confidence": 0.77, "is_ambiguous": true, "missing_context": "The specific bug, ticket, or problem being discussed."}
+{"query": "How do I solve this?", "intent": "ambiguous", "confidence": 0.79, "is_ambiguous": true, "missing_context": "The specific problem or error that needs to be solved."}
+{"query": "What's the best approach?", "intent": "ambiguous", "confidence": 0.75, "is_ambiguous": true, "missing_context": "The specific technical decision or problem being considered."}
+{"query": "Where is it?", "intent": "ambiguous", "confidence": 0.78, "is_ambiguous": true, "missing_context": "The specific file, setting, or resource being looked for."}
+{"query": "Who knows about this?", "intent": "ambiguous", "confidence": 0.74, "is_ambiguous": true, "missing_context": "The specific topic, system, or decision being referenced."}
+{"query": "Can you explain it?", "intent": "ambiguous", "confidence": 0.76, "is_ambiguous": true, "missing_context": "The specific concept, code, or term being referenced."}
+{"query": "When will it be done?", "intent": "ambiguous", "confidence": 0.75, "is_ambiguous": true, "missing_context": "The specific deliverable, feature, or task being tracked."}
+{"query": "What's the impact?", "intent": "ambiguous", "confidence": 0.74, "is_ambiguous": true, "missing_context": "The specific change, bug, or decision whose impact is being assessed."}
+{"query": "What are the consequences?", "intent": "ambiguous", "confidence": 0.75, "is_ambiguous": true, "missing_context": "The specific action or decision whose consequences are being evaluated."}
+{"query": "What's the solution?", "intent": "ambiguous", "confidence": 0.76, "is_ambiguous": true, "missing_context": "The specific problem or challenge for which a solution is needed."}
+{"query": "How much time do we have?", "intent": "ambiguous", "confidence": 0.74, "is_ambiguous": true, "missing_context": "The specific deadline, milestone, or time constraint being referenced."}
+{"query": "What's the priority?", "intent": "ambiguous", "confidence": 0.75, "is_ambiguous": true, "missing_context": "The specific task, ticket, or decision being prioritized."}
+{"query": "Who made the change?", "intent": "ambiguous", "confidence": 0.76, "is_ambiguous": true, "missing_context": "The specific code change, commit, or decision being investigated."}
+{"query": "What is Bitcoin?", "intent": "off_topic", "confidence": 0.92, "is_ambiguous": false, "missing_context": "None"}
+{"query": "How do I cook risotto?", "intent": "off_topic", "confidence": 0.94, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What is the best hiking trail near me?", "intent": "off_topic", "confidence": 0.88, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Who is the prime minister of Canada?", "intent": "off_topic", "confidence": 0.93, "is_ambiguous": false, "missing_context": "None"}
+{"query": "How do I learn to swim?", "intent": "off_topic", "confidence": 0.91, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What are the best beaches in Greece?", "intent": "off_topic", "confidence": 0.90, "is_ambiguous": false, "missing_context": "None"}
+{"query": "How do I adopt a dog?", "intent": "off_topic", "confidence": 0.92, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What is the best way to invest money?", "intent": "off_topic", "confidence": 0.87, "is_ambiguous": false, "missing_context": "None"}
+{"query": "Show me pictures of puppies.", "intent": "off_topic", "confidence": 0.91, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What is the capital of Australia?", "intent": "off_topic", "confidence": 0.90, "is_ambiguous": false, "missing_context": "None"}
+{"query": "How do I start a vegetable garden?", "intent": "off_topic", "confidence": 0.91, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What's the best way to clean a coffee maker?", "intent": "off_topic", "confidence": 0.92, "is_ambiguous": false, "missing_context": "None"}
+{"query": "How do I make sourdough bread?", "intent": "off_topic", "confidence": 0.93, "is_ambiguous": false, "missing_context": "None"}
+{"query": "What's the best gaming console?", "intent": "off_topic", "confidence": 0.87, "is_ambiguous": false, "missing_context": "None"}
+{"query": "How do I get from the airport to downtown?", "intent": "off_topic", "confidence": 0.90, "is_ambiguous": false, "missing_context": "None"}
+{"query": "huh???", "intent": "unclear", "confidence": 1.0, "is_ambiguous": true, "missing_context": "Garbled input — not a meaningful query."}
+{"query": "wut", "intent": "unclear", "confidence": 1.0, "is_ambiguous": true, "missing_context": "Slang abbreviation — cannot determine intent."}
+{"query": "omg", "intent": "unclear", "confidence": 0.95, "is_ambiguous": true, "missing_context": "Acronym alone — not a query."}
+{"query": "lmao", "intent": "unclear", "confidence": 0.95, "is_ambiguous": true, "missing_context": "Acronym alone — not a meaningful query."}
+{"query": "hello there", "intent": "unclear", "confidence": 0.80, "is_ambiguous": true, "missing_context": "Greeting without a specific request or question."}
+{"query": "bruh", "intent": "unclear", "confidence": 0.95, "is_ambiguous": true, "missing_context": "Single slang word — cannot determine intent."}
+{"query": "算了", "intent": "unclear", "confidence": 0.85, "is_ambiguous": true, "missing_context": "Non-English input — cannot determine intent without context."}
+{"query": "abc123def", "intent": "unclear", "confidence": 1.0, "is_ambiguous": true, "missing_context": "Garbled alphanumeric string — not a meaningful query."}
+{"query": "w", "intent": "unclear", "confidence": 0.95, "is_ambiguous": true, "missing_context": "Single character — cannot determine intent."}
+{"query": "ty", "intent": "unclear", "confidence": 0.90, "is_ambiguous": true, "missing_context": "Abbreviation — not a specific query or request."}
+{"query": "nah", "intent": "unclear", "confidence": 0.90, "is_ambiguous": true, "missing_context": "Single word response — not a query."}
+{"query": "👍", "intent": "unclear", "confidence": 0.95, "is_ambiguous": true, "missing_context": "Emoji alone — not a meaningful query."}
+{"query": "etc etc", "intent": "unclear", "confidence": 0.90, "is_ambiguous": true, "missing_context": "Meaningless repetition — cannot determine intent."}
+{"query": "wait what", "intent": "unclear", "confidence": 0.85, "is_ambiguous": true, "missing_context": "Incomplete expression — no specific question or request."}
+{"query": "hmm ok", "intent": "unclear", "confidence": 0.85, "is_ambiguous": true, "missing_context": "Reaction without a specific query."}
