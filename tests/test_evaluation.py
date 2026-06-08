@@ -131,15 +131,17 @@ class TestReformulationMetrics:
 
     def test_complete_output_passes(self):
         """When both reformulated_query and reason are non-empty, quality passes."""
-        class Ex:
-            original_query = "What are the requirements?"
-            no_change_expected = False
+        import dspy
 
-        class Pred:
-            reformulated_query = "What are the requirements for the API endpoint?"
-            reformulation_reason = "Added API endpoint as context"
-
-        assert reformulation_quality(Ex(), Pred()) is True
+        example = dspy.Example(
+            original_query="What are the requirements?",
+            no_change_expected=False,
+        )
+        prediction = dspy.Example(
+            reformulated_query="What are the requirements for the API endpoint?",
+            reformulation_reason="Added API endpoint as context",
+        )
+        assert reformulation_quality(example, prediction) is True
 
     def test_empty_reformulated_query_fails(self):
         """Empty reformulated_query should fail quality check."""
@@ -167,15 +169,17 @@ class TestReformulationMetrics:
 
     def test_no_change_expected_matches_original(self):
         """When no_change_expected=True, reformulated should match original."""
-        class Ex:
-            original_query = "What is Python?"
-            no_change_expected = True
+        import dspy
 
-        class Pred:
-            reformulated_query = "What is Python?"
-            reformulation_reason = "No changes needed"
-
-        assert reformulation_quality(Ex(), Pred()) is True
+        example = dspy.Example(
+            original_query="What is Python?",
+            no_change_expected=True,
+        )
+        prediction = dspy.Example(
+            reformulated_query="What is Python?",
+            reformulation_reason="No changes needed",
+        )
+        assert reformulation_quality(example, prediction) is True
 
     def test_length_sanity_pass(self):
         """Reasonable-length reformulation should pass sanity check."""

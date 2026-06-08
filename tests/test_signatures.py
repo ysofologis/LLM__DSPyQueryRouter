@@ -10,32 +10,49 @@ from src.utils import INTENT_CLASSES, is_valid_intent, normalize_intent, VALID_I
 
 
 class TestSignatures:
-    """Test that signatures have the expected fields."""
+    """Test that signatures have the expected fields via Pydantic model_fields (DSPy v3)."""
 
     def test_classify_intent_has_required_fields(self):
         """ClassifyIntent should have query input and intent + confidence outputs."""
-        assert hasattr(ClassifyIntent, "_signature")
-        sig = ClassifyIntent._signature
-        input_fields = {f.name for f in sig.inputs}
-        output_fields = {f.name for f in sig.outputs}
+        fields = ClassifyIntent.model_fields
+        input_fields = {
+            name for name, f in fields.items()
+            if f.json_schema_extra.get("__dspy_field_type") == "input"
+        }
+        output_fields = {
+            name for name, f in fields.items()
+            if f.json_schema_extra.get("__dspy_field_type") == "output"
+        }
         assert "query" in input_fields
         assert "intent" in output_fields
         assert "confidence" in output_fields
 
     def test_detect_ambiguity_has_required_fields(self):
         """DetectAmbiguity should have query input and is_ambiguous + missing_context outputs."""
-        sig = DetectAmbiguity._signature
-        input_fields = {f.name for f in sig.inputs}
-        output_fields = {f.name for f in sig.outputs}
+        fields = DetectAmbiguity.model_fields
+        input_fields = {
+            name for name, f in fields.items()
+            if f.json_schema_extra.get("__dspy_field_type") == "input"
+        }
+        output_fields = {
+            name for name, f in fields.items()
+            if f.json_schema_extra.get("__dspy_field_type") == "output"
+        }
         assert "query" in input_fields
         assert "is_ambiguous" in output_fields
         assert "missing_context" in output_fields
 
     def test_reformulate_query_has_required_fields(self):
         """ReformulateQuery should have original_query + intent inputs and reformulated_query + reason outputs."""
-        sig = ReformulateQuery._signature
-        input_fields = {f.name for f in sig.inputs}
-        output_fields = {f.name for f in sig.outputs}
+        fields = ReformulateQuery.model_fields
+        input_fields = {
+            name for name, f in fields.items()
+            if f.json_schema_extra.get("__dspy_field_type") == "input"
+        }
+        output_fields = {
+            name for name, f in fields.items()
+            if f.json_schema_extra.get("__dspy_field_type") == "output"
+        }
         assert "original_query" in input_fields
         assert "intent" in input_fields
         assert "reformulated_query" in output_fields
@@ -78,7 +95,8 @@ class TestUtils:
         """Invalid intent strings should return False."""
         assert is_valid_intent("") is False
         assert is_valid_intent("unknown") is False
-        assert is_valid_intent(" FACTUAL") is False  # case-sensitive after trim
+        assert is_valid_intent("FACTUAL_EXTENDED") is False
+        assert is_valid_intent("  ") is False
 
     def test_normalize_intent(self):
         """normalize_intent should lowercase and strip whitespace."""

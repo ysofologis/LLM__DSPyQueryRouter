@@ -141,7 +141,8 @@ def reformulation_quality(
     if not reformulated or not reason:
         return False
 
-    expected_unchanged = example.get("no_change_expected", False)
+    # Use getattr to support both dspy.Example (Pydantic) and plain objects
+    expected_unchanged = getattr(example, "no_change_expected", False)
 
     if expected_unchanged:
         # Should be identical to original
