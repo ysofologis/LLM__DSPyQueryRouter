@@ -350,7 +350,7 @@ def build_interface() -> gr.Blocks:
 
         gr.Markdown("""
         ---
-        **Portfolio Demo**: This project demonstrates DSPy compilation — replacing hand-written prompts with
+        **Demo**: This project demonstrates DSPy compilation — replacing hand-written prompts with
         few-shot learned behavior. See the [README](README.md) for the full methodology.
         """)
 

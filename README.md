@@ -2,7 +2,7 @@
 
 **Intent Classification & Query Reformulation — powered by DSPy compilation**
 
-A portfolio project demonstrating DSPy v2.5+ skills: signatures, teleprompters, compilation vs. prompting paradigm, and LangSmith tracing.
+A demo project demonstrating DSPy v2.5+ skills: signatures, teleprompters, compilation vs. prompting paradigm, and LangSmith tracing.
 
 ---
 
@@ -24,7 +24,7 @@ User Query
 
 ## 🔬 The Core Demo: Compiled vs. Baseline
 
-The portfolio story is **"DSPy compilation beats hand-written prompts"**.
+The project story is **"DSPy compilation beats hand-written prompts"**.
 
 Every DSPy module is defined by a **signature** (what to do) and compiled by a **teleprompter** (how to prompt):
 - **Zero-shot (baseline)**: No examples, raw signature description only
@@ -170,7 +170,7 @@ After running evaluation:
 | `results/classification.json` | Accuracy, F1 (macro), per-class precision/recall, confusion matrix |
 | `results/detector.json` | Ambiguity detection accuracy + context precision |
 | `results/reformulation.json` | SBERT similarity, preservation rate |
-| `results/ablation.json` | **The main portfolio demo** — compiled vs. baseline accuracy |
+| `results/ablation.json` | **The main demo** — compiled vs. baseline accuracy |
 
 ---
 
@@ -223,4 +223,3 @@ pydantic>=2.0       # Settings validation
 
 ---
 
-*Built as a portfolio project by Yiannis Sofologis. Questions? Open an issue.*
