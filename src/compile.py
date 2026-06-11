@@ -116,7 +116,7 @@ def compile_classifier(
         max_labeled_demos=max_labeled_demos,
     )
 
-    compiler_lm = get_lm(model="gpt-4o-mini", temperature=0.0)
+    compiler_lm = get_lm(model=None, temperature=0.0)
     with dspy.settings.context(lm=compiler_lm):
         classifier = ClassifierModule()
         compiled = teleprompter.compile(classifier, trainset=trainset)
@@ -158,7 +158,7 @@ def compile_detector(
         max_labeled_demos=max_labeled_demos,
     )
 
-    compiler_lm = get_lm(model="gpt-4o-mini", temperature=0.0)
+    compiler_lm = get_lm(model=None, temperature=0.0)
     with dspy.settings.context(lm=compiler_lm):
         detector = DetectorModule()
         compiled = teleprompter.compile(detector, trainset=trainset)
@@ -205,7 +205,7 @@ def compile_reformulator(
         verbose=True,
     )
 
-    compiler_lm = get_lm(model="gpt-4o-mini", temperature=0.0)
+    compiler_lm = get_lm(model=None, temperature=0.0)
     with dspy.settings.context(lm=compiler_lm):
         reformulator = ReformulatorModule()
         compiled = teleprompter.compile(reformulator, trainset=trainset)
@@ -224,12 +224,12 @@ def save_compiled(
     """
     Save a compiled DSPy module to disk.
 
-    Uses dspy.save / dspy.load under the hood.
+    Uses module.save() which writes a directory of files.
     """
     dir = dir or _COMPILED_DIR
     dir.mkdir(parents=True, exist_ok=True)
-    path = dir / f"{name}.json"
-    dspy.save(path=str(path), **module.state())
+    path = dir / name
+    module.save(str(path), save_program=True)
     print(f"[save] Saved compiled module → {path}")
     return path
 
@@ -237,7 +237,7 @@ def save_compiled(
 def load_compiled(name: str, *, dir: Path | None = None) -> dspy.Module:
     """Load a compiled DSPy module from disk."""
     dir = dir or _COMPILED_DIR
-    path = dir / f"{name}.json"
+    path = dir / name
     state = dspy.load(str(path))
     print(f"[load] Loaded compiled module ← {path}")
     return state
@@ -250,7 +250,7 @@ def main() -> None:
 
     parser = argparse.ArgumentParser(description="Compile DSPy Query Router modules")
     parser.add_argument(
-        "--module", "-m",
+        "--dsp-module", "-dspm",
         choices=["classifier", "detector", "reformulator", "all"],
         default="all",
         help="Which module(s) to compile",
@@ -276,24 +276,24 @@ def main() -> None:
 
     compiled: dict[str, dspy.Module] = {}
 
-    if args.module in ("classifier", "all"):
-        clf_path = _COMPILED_DIR / "classifier.json"
+    if args.dsp_module in ("classifier", "all"):
+        clf_path = _COMPILED_DIR / "classifier"
         if args.skip_existing and clf_path.exists():
             print("[skip] classifier already compiled")
         else:
             compiled["classifier"] = compile_classifier()
             save_compiled(compiled["classifier"], "classifier")
 
-    if args.module in ("detector", "all"):
-        det_path = _COMPILED_DIR / "detector.json"
+    if args.dsp_module in ("detector", "all"):
+        det_path = _COMPILED_DIR / "detector"
         if args.skip_existing and det_path.exists():
             print("[skip] detector already compiled")
         else:
             compiled["detector"] = compile_detector()
             save_compiled(compiled["detector"], "detector")
 
-    if args.module in ("reformulator", "all"):
-        ref_path = _COMPILED_DIR / "reformulator.json"
+    if args.dsp_module in ("reformulator", "all"):
+        ref_path = _COMPILED_DIR / "reformulator"
         if args.skip_existing and ref_path.exists():
             print("[skip] reformulator already compiled")
         else:

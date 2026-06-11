@@ -358,9 +358,10 @@ def main() -> None:
 
     parser = argparse.ArgumentParser(description="Evaluate DSPy Query Router modules")
     parser.add_argument(
-        "--module", "-m",
+        "--dsp-module", "-dspm",
         choices=["classifier", "detector", "reformulator", "all"],
         default="all",
+        help="Which module(s) to compile",
     )
     parser.add_argument(
         "--ablation",
@@ -388,7 +389,7 @@ def main() -> None:
 
     results: dict[str, Any] = {}
 
-    if args.module in ("classifier", "all"):
+    if args.dsp_module in ("classifier", "all"):
         try:
             clf = load_compiled("classifier", dir=_COMPILED_DIR)
             clf_results = eval_classification(clf)
@@ -398,7 +399,7 @@ def main() -> None:
         except FileNotFoundError:
             print("[warn] No compiled classifier found. Run `python -m src.compile` first.")
 
-    if args.module in ("detector", "all"):
+    if args.dsp_module in ("detector", "all"):
         try:
             det = load_compiled("detector", dir=_COMPILED_DIR)
             det_results = eval_ambiguity_detection(det)
@@ -408,7 +409,7 @@ def main() -> None:
         except FileNotFoundError:
             print("[warn] No compiled detector found. Run `python -m src.compile` first.")
 
-    if args.module in ("reformulator", "all"):
+    if args.dsp_module in ("reformulator", "all"):
         try:
             ref = load_compiled("reformulator", dir=_COMPILED_DIR)
             clf = load_compiled("classifier", dir=_COMPILED_DIR)

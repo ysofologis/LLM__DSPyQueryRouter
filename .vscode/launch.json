@@ -1,0 +1,45 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "debug compile",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "src.compile",
+            "args": [
+                "--dsp-module",
+                "classifier",
+                "--trials",
+                "30"
+            ],
+            "envFile": "${workspaceFolder}/.env",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "debug evaluate",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "src.evaluate",
+            "args": [
+                "--dsp-module",
+                "detector",
+                "--ablation",
+                "--save"
+            ],
+            "envFile": "${workspaceFolder}/.env",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "debug app (Gradio UI)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "src.app",
+            "args": [],
+            "envFile": "${workspaceFolder}/.env",
+            "console": "integratedTerminal"
+        }
+    ]
+}
